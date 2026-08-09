@@ -1,10 +1,11 @@
 # Features
 
-Vertex focuses on frame pacing, chunk updates, and optional visual features for the vanilla Minecraft 1.7.10 client.
+Vertex focuses on frame pacing, chunk updates, and optional visual features for the vanilla Minecraft 1.7.10 client. This page tracks the `main` branch.
 
 ## Performance features
 
-- **Multi-core chunk building:** Worker threads build chunk geometry. This feature is on by default in Vertex 0.3.2.
+- **Arena terrain renderer:** Chunk sections share per-region vertex buffers, and each frame draws them in a small number of batched submissions instead of one draw per section. This renderer is the default. At render distance 16 it reduced submission time from 8.26 ms to 0.30 ms per frame in our measurements. The `renderer` option selects `vbo`, `displaylist`, or `legacy` as alternatives; a failure falls back to the vanilla path automatically.
+- **Multi-core chunk building:** Worker threads build chunk geometry. This feature is on by default since Vertex 0.3.2.
 - **Interactive render priority:** A nearby block edit moves its chunk section ahead of the normal update queue. Vertex processes a maximum of four promoted sections in one frame.
 - **Render-pass controls:** You can disable the sky, clouds, weather, void particles, texture animations, and distance fog.
 - **Dynamic lights:** Held light sources illuminate nearby blocks for all players.
@@ -17,6 +18,12 @@ Vertex focuses on frame pacing, chunk updates, and optional visual features for 
 - Stable, numbered entity texture variants
 - Natural texture mirror variants
 - Better grass side textures
+
+## Gameplay features
+
+- **Fullbright:** Full-brightness rendering that also skips light-triggered chunk rebuilds. A Video Settings button controls it.
+- **Freelook:** Hold a key (default Left Alt, rebindable in Controls) to orbit the camera while the character keeps its heading, movement direction, and aim. Release to snap back.
+- **Toggle sprint:** Tap the sprint key once to keep sprinting. Every vanilla sprint rule stays in charge.
 
 ## Interface features
 

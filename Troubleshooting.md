@@ -24,7 +24,7 @@ Confirm that you selected the `1.7.10-Vertex` profile. Vertex supports the vanil
 1. Confirm that you edit `vertex.properties` in the active game directory.
 2. Use only `true` or `false` for declared keys.
 3. Wait approximately one second for a normal option.
-4. Restart the game after a change to `multicore`.
+4. Restart the game after a change to `multicore` or `renderer`.
 
 Vertex uses the declared default for an invalid value.
 
@@ -33,10 +33,14 @@ Vertex uses the declared default for an invalid value.
 Set this value, and then restart the game:
 
 ```properties
-multicore=false
+renderer=legacy
 ```
 
-If the problem stops, keep the log and report the result. This information helps isolate the multi-core path.
+If the problem stops, keep the log and report the result. This information helps isolate the arena renderer path. If the problem continues, also test with this value:
+
+```properties
+multicore=false
+```
 
 ## A resource-pack feature has a problem
 
@@ -65,6 +69,7 @@ Include this information:
 - Actual result
 - Relevant log section
 - Resource-pack name, if applicable
+- Result with `renderer=legacy`, if the defect affects chunk rendering
 - Result with `multicore=false`, if the defect affects chunk rendering
 
 [Open a Vertex issue](https://github.com/maxmanolov/vertex/issues/new)

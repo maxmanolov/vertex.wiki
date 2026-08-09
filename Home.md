@@ -2,7 +2,7 @@
 
 Vertex is a standalone performance optimization mod for Minecraft 1.7.10. It uses LaunchWrapper and does not require Forge.
 
-The current release is [Vertex 0.3.2](https://github.com/maxmanolov/vertex/releases/latest).
+The current release is [Vertex 0.4.0](https://github.com/maxmanolov/vertex/releases/latest). This wiki tracks the `main` branch; the newest entries may not be in the latest tagged release yet.
 
 ## Start here
 
