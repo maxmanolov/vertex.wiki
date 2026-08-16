@@ -56,6 +56,8 @@ Damage, critical-hit, block-breaking, and item-pickup particles always appear.
 | `antialiasing` | `0` | Multisampled rendering: `0`, `2`, `4`, or `8` samples. Restart the game after a change. |
 | `swampColors` | `true` | Use the swamp's special grass and foliage tint. |
 | `smoothBiomes` | `true` | Blend grass, foliage, and water colors across biome borders. Off uses one lookup per block. |
+| `clearWater` | `false` | Scale the water texture alpha to 40% so water is noticeably see-through. Applies live. |
+| `fullscreenMode` | `default` | Fullscreen resolution: `default` follows the desktop, or a `WxH` from the available modes. Applies on the next fullscreen switch. |
 
 ## Resource-pack features
 
@@ -68,6 +70,7 @@ Damage, critical-hit, block-breaking, and item-pickup particles always appear.
 | `randomEntities` | `true` | Use numbered resource-pack textures for mobs. |
 | `customSky` | `true` | Render custom resource-pack sky layers. |
 | `connectedTextures` | `true` | Apply connected-texture rules from `mcpatcher/ctm`. |
+| `customFonts` | `true` | Load HD fonts from packs' `mcpatcher/font` path when present (both vanilla fonts; glyph widths derive from the pack image). |
 
 ## Performance and pipeline
 

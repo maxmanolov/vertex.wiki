@@ -22,6 +22,7 @@ Vertex focuses on frame pacing, chunk updates, and optional visual features for 
 - Natural texture mirror variants
 - Better grass side textures
 - Connected textures (`mcpatcher/ctm` rules)
+- HD custom fonts (`mcpatcher/font`, both vanilla fonts, live toggle)
 
 ## Gameplay features
 
@@ -35,6 +36,8 @@ Vertex focuses on frame pacing, chunk updates, and optional visual features for 
 - FPS counter and frame-time lagometer overlays
 - A client-visual day/night override that leaves gameplay time untouched
 - A configurable singleplayer autosave interval
+- Clear water (40% water texture alpha, live in both directions)
+- A fullscreen resolution selector (Default or any available WxH)
 - Chat background control
 - Scoreboard background control
 - Buttons for both controls in Chat Settings
