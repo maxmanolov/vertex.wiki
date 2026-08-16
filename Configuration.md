@@ -60,6 +60,7 @@ Damage, critical-hit, block-breaking, and item-pickup particles always appear.
 |---|---:|---|
 | `customColors` | `true` | Use resource-pack grass and foliage color maps. |
 | `betterGrass` | `false` | Use the grass top texture on connected grass sides. |
+| `betterSnow` | `false` | Draw a snow layer under fences, walls, and plants next to snow. |
 | `naturalTextures` | `true` | Use mirror variants from `natural.properties`. |
 | `randomEntities` | `true` | Use numbered resource-pack textures for mobs. |
 | `customSky` | `true` | Render custom resource-pack sky layers. |
