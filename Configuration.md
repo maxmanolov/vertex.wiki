@@ -2,7 +2,7 @@
 
 Vertex creates `vertex.properties` in the game directory. Most changes apply in the game within approximately one second. This page tracks the `main` branch.
 
-Use `true` to enable a feature. Use `false` to disable a feature or a render pass. The `multicore`, `renderer`, and `fastMath` options require a restart.
+Use `true` to enable a feature. Use `false` to disable a feature or a render pass. The `multicore`, `renderer`, `fastMath`, and `antialiasing` options require a restart.
 
 Almost every option also has a button on the six-page Video Settings menu (Video, Details, Animations, Quality, Performance, Other). The menu and the file write the same configuration.
 
@@ -49,10 +49,13 @@ Damage, critical-hit, block-breaking, and item-pickup particles always appear.
 |---|---:|---|
 | `trees` | `default` | Leaf rendering: `default` follows Graphics, `fast` forces opaque, `fancy` forces transparent. |
 | `droppedItems` | `default` | Dropped items: `default` follows Graphics, `fast` forces flat, `fancy` forces 3D. |
+| `grass` | `default` | Grass sides: `default` follows Graphics, `fast` forces plain, `fancy` forces the biome-tinted overlay. |
 | `aoLevel` | `100` | Smooth lighting corner darkening: `0`, `50`, or `100` percent. |
 | `dynamicFov` | `true` | Widen the field of view during sprinting and speed effects. |
 | `mipmapType` | `nearest` | Terrain texture minification: `nearest` or `linear`. |
+| `antialiasing` | `0` | Multisampled rendering: `0`, `2`, `4`, or `8` samples. Restart the game after a change. |
 | `swampColors` | `true` | Use the swamp's special grass and foliage tint. |
+| `smoothBiomes` | `true` | Blend grass, foliage, and water colors across biome borders. Off uses one lookup per block. |
 
 ## Resource-pack features
 
